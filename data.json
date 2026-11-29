@@ -1,17 +1,17 @@
 {
   "version": "3.7.0",
-  "generated_at": "2026-11-28T15:15+01:00",
+  "generated_at": "2026-11-29T15:17+01:00",
   "grade_1": {
     "label": "1. klasse",
-    "week": "uke 48",
-    "today_day": "lørdag",
+    "week": "uke 49",
+    "today_day": "søndag",
     "today_homework": "Leksefri",
     "next_day": "helg",
     "next_homework": "",
     "homework": {
-      "mandag": "Jobb med arkene du har fått. (Egen mail om dette er sendt i visma)",
-      "tirsdag": "Jobb med arkene du har fått. (Egen mail om dette er sendt i visma)",
-      "onsdag": "Jobb med arkene du har fått. (Egen mail om dette er sendt i visma)",
+      "mandag": "Les første side av leseleksa (merket forøvelse) tre ganger. Gjør skriveoppgavene på side 2.",
+      "tirsdag": "Les første side av leseleksa (merket forøvelse) en gang. Les tegneserien tre ganger",
+      "onsdag": "Les tegneserien og jobb med spørsmålene (merket etterarbeid) muntlig.",
       "torsdag": "",
       "fredag": ""
     },
@@ -22,7 +22,7 @@
       "torsdag": "",
       "fredag": ""
     },
-    "source": "https://www.tingsakerskole.no/files/2026/11/uke_48.pdf"
+    "source": "https://www.tingsakerskole.no/files/2026/11/49.pdf"
   },
   "grade_4b": {
     "label": "4. klasse",
@@ -42,7 +42,7 @@
       "fredag": ""
     },
     "source": "https://www.tingsakerskole.no/files/2026/11/0-uke_48_1.pdf",
-    "today_day": "lørdag",
+    "today_day": "søndag",
     "today_homework": "",
     "next_day": "helg",
     "next_homework": ""
