@@ -1,12 +1,12 @@
 {
   "version": "3.7.0",
-  "generated_at": "2026-12-02T00:55+01:00",
+  "generated_at": "2026-12-03T06:05+01:00",
   "grade_1": {
     "label": "1. klasse",
     "week": "uke 49",
-    "today_day": "onsdag",
-    "today_homework": "Les tegneserien og jobb med spørsmålene (merket etterarbeid) muntlig.",
-    "next_day": "torsdag",
+    "today_day": "torsdag",
+    "today_homework": "",
+    "next_day": "helg",
     "next_homework": "",
     "homework": {
       "mandag": "Les første side av leseleksa (merket forøvelse) tre ganger. Gjør skriveoppgavene på side 2.",
@@ -42,9 +42,9 @@
       "fredag": ""
     },
     "source": "https://www.tingsakerskole.no/files/2026/11/uke_49.pdf",
-    "today_day": "onsdag",
-    "today_homework": "Les minst 15 minutter i bibliotekboka eller ei bok du har hjemme. Øv på sangtekstene til vinterfesten",
-    "next_day": "torsdag",
-    "next_homework": "Les minst 15 minutter i bibliotekboka eller ei bok du har hjemme. Finskrift: ord med j-lyd som skrives med j, g eller gj."
+    "today_day": "torsdag",
+    "today_homework": "Les minst 15 minutter i bibliotekboka eller ei bok du har hjemme. Finskrift: ord med j-lyd som skrives med j, g eller gj.",
+    "next_day": "helg",
+    "next_homework": ""
   }
 }
